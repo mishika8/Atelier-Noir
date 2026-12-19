@@ -677,10 +677,16 @@
       <button class="close-btn" id="closeBagDrawer">&times;</button>
     </div>
     <div class="drawer-body" id="bagDrawerBody"></div>
-    <div class="drawer-foot">
+    <form class="drawer-foot" id="checkoutForm" action="https://formspree.io/f/mgayljpv" method="POST">
+      <input type="text" name="customer_name" placeholder="Full Name" required style="width:100%; padding:10px; margin-bottom:8px; border:1px solid var(--border); border-radius:var(--radius); background:var(--bg); color:var(--ink);" />
+      <input type="tel" name="phone" placeholder="WhatsApp / Phone Number" required style="width:100%; padding:10px; margin-bottom:8px; border:1px solid var(--border); border-radius:var(--radius); background:var(--bg); color:var(--ink);" />
+      <input type="text" name="address" placeholder="Delivery Address & Pincode" required style="width:100%; padding:10px; margin-bottom:12px; border:1px solid var(--border); border-radius:var(--radius); background:var(--bg); color:var(--ink);" />
+      <input type="hidden" name="order_summary" id="orderSummaryInput" />
       <div style="display:flex; justify-content:space-between; font-weight:600; margin-bottom:12px;">
         <span>Subtotal</span><span id="bagSubtotal">₹0</span>
       </div>
+      <button type="submit" class="btn-primary" style="width:100%;">Place Order</button>
+    </form>
       <button class="btn-primary" id="checkoutBtn" style="width:100%;">Proceed to Checkout</button>
     </div>
   </aside>
